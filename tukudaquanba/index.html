@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图库大全_高清图片素材下载_正版图库大全</title>
+<meta name="description" content="图库大全提供高清图片素材在线浏览与下载，涵盖摄影、插画、背景、商务、自然等分类，正版授权、免费与商用素材一站获取。">
+<meta name="keywords" content="图库大全,高清图片素材,免费图库,正版图库大全,图片素材下载">
+<link rel="canonical" href="https://www.tukudq.example/">
+<meta property="og:title" content="图库大全_高清图片素材下载_正版图库大全">
+<meta property="og:description" content="图库大全汇集高清图片素材与正版授权图库，支持分类检索、标签筛选与一键下载。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"图库大全",
+  "alternateName":"图库大全图片素材平台",
+  "url":"https://www.tukudq.example/",
+  "description":"图库大全是一个高清图片素材与正版图库浏览平台，提供摄影、插画、背景等分类的免费与商用图片素材。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tukudq.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12489c;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#16202e;
+  --ink-2:#41506a;
+  --line:#dfe6f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Segoe UI",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4aa3ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;align-items:center;flex-wrap:wrap;}
+.nav a{
+  padding:.42rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2f63 0%,#1f6feb 58%,#3a8cff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(255,122,69,.24),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:4.2rem 0 3.4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 1rem;font-weight:800;}
+.hero h1 span{color:#ffd8c4;}
+.hero p{margin:0 0 1.6rem;font-size:clamp(.98rem,1.6vw,1.08rem);color:rgba(255,255,255,.9);max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none;color:var(--brand-dark);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-solid{background:var(--brand);color:#fff;}
+.btn-solid:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;}
+.stat{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:.95rem 1rem;
+}
+.stat strong{display:block;font-size:1.5rem;font-weight:800;line-height:1.25;}
+.stat span{font-size:.85rem;color:rgba(255,255,255,.86);}
+
+/* search */
+.search-bar{
+  position:relative;z-index:2;margin-top:-1.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+}
+.search-bar label{font-weight:700;font-size:.93rem;color:var(--ink-2);}
+.search-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.96rem;font-family:inherit;color:var(--ink);
+  background:#fbfdff;transition:border-color .2s,box-shadow .2s;
+}
+.search-bar input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none;}
+.search-hint{flex:1 1 100%;font-size:.86rem;color:var(--ink-2);margin:0;}
+.search-hint.is-empty{color:#c0392b;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;font-weight:800;letter-spacing:.3px;}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* tags filter */
+.tag-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.tag-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+/* gallery grid */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(22,32,46,.05);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(22,32,46,.14);border-color:#c7dcff;}
+.card-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9eef7;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(22,32,46,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.free{background:#0f9d6a;}
+.card-body{padding:1rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;font-weight:700;line-height:1.4;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#6c7a90;}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f6f9ff;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.34rem .72rem;font-size:.83rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#eef5ff;}
+.icon-btn[aria-pressed="true"].like{background:#ffe9e3;border-color:var(--accent);color:#d1490b;}
+.icon-btn[aria-pressed="true"].save{background:#e6f6ee;border-color:#0f9d6a;color:#0b7a52;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split ul{padding-left:1.15rem;margin:.9rem 0 1.4rem;color:var(--ink-2);}
+.split li{margin-bottom:.45rem;}
+
+/* feature cards */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7dcff;}
+.feature .num{
+  width:2.3rem;height:2.3rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.75rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.05rem;}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* article list */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem;}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c7dcff;transform:translateY(-3px);}
+.article time{font-size:.8rem;color:#6c7a90;letter-spacing:.4px;}
+.article h3{margin:0;font-size:1.06rem;line-height:1.45;}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.read-more{align-self:flex-start;font-size:.88rem;font-weight:700;color:var(--brand);}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:920px;}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c7dcff;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.9rem .95rem 0;font-weight:700;
+  font-size:.98rem;position:relative;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";position:absolute;right:.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.25rem;font-weight:700;transition:transform .2s;
+}
+details[open] summary::after{content:"−";}
+details p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2);}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,#0f2f63,#1f6feb 70%);
+  color:#fff;border-radius:var(--radius);padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem);}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem;}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input[type=email]{
+  flex:1 1 200px;min-width:0;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;font-family:inherit;
+}
+.cta input[type=email]::placeholder{color:rgba(255,255,255,.7);}
+.cta input[type=email]:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff;}
+.cta-msg{flex:1 1 100%;font-size:.85rem;color:#ffe0d2;margin:0;}
+
+/* footer */
+.site-footer{background:#0d1826;color:#c3cfdf;padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-grid p{font-size:.88rem;margin:0 0 .8rem;color:#9fb0c6;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.5rem;font-size:.88rem;}
+.footer-grid a{color:#c3cfdf;}
+.footer-grid a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b9cb4;
+}
+
+/* toast + top btn */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 2.8rem;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .cta{grid-template-columns:1fr;padding:1.9rem;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.6rem;margin-top:.7rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .header-inner{flex-wrap:wrap;}
+  .nav a{padding:.6rem .9rem;border-radius:8px;}
+  .nav-toggle{display:inline-block;}
+  section{padding:2.4rem 0;}
+  .hero-stats{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;}
+  .cta{padding:1.5rem;}
+}
+@media (max-width:480px){
+  .gallery{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-bar{padding:.85rem;}
+  .stat strong{font-size:1.3rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="图库大全首页">
+      <span class="logo-mark" aria-hidden="true">图</span>图库大全
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#gallery">素材图库</a>
+      <a href="#value">平台优势</a>
+      <a href="#topics">图库资讯</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>图库大全：把高清图片素材<b>收进一个入口</b>，<span>正版授权随手可得</span></h1>
+        <p>图库大全汇聚摄影、插画、背景、商务、自然等数十个分类的高清图片素材。无论你需要官网首图、公众号配图，还是商业海报底图，都能在正版图库大全中快速检索、清晰授权、一键下载。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览素材分类</a>
+          <a class="btn btn-ghost" href="#guide">下载与授权说明</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>128 万+</strong><span>可检索图片素材</span></div>
+        <div class="stat"><strong>36 类</strong><span>主题与场景分类</span></div>
+        <div class="stat"><strong>4K</strong><span>最高分辨率输出</span></div>
+        <div class="stat"><strong>0 元起</strong><span>免费商用授权入口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="search-bar" role="search">
+      <label for="kw">在素材图库里搜索：</label>
+      <input id="kw" type="search" placeholder="输入关键词，如 商务、自然、背景、城市夜景" autocomplete="off" aria-describedby="searchHint">
+      <button class="btn btn-solid" type="button" id="searchBtn">筛选</button>
+      <p class="search-hint" id="searchHint">输入关键词即可实时过滤下方图库大全素材卡片，支持标题、分类与标签匹配。</p>
+    </div>
+  </div>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">MATERIAL LIBRARY</span>
+        <h2>图库大全素材分类：从实拍到矢量，一次看全</h2>
+        <p>本页展示的都是经过人工复筛的高清图片素材样本。每一张卡片都标注了授权方式、常见用途与推荐规格，方便你在图库大全中按需取用，减少反复试错带来的时间损耗。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="素材标签筛选">
+        <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部素材</button>
+        <button class="tag-btn" type="button" data-tag="自然" aria-pressed="false">自然风光</button>
+        <button class="tag-btn" type="button" data-tag="商务" aria-pressed="false">商务办公</button>
+        <button class="tag-btn" type="button" data-tag="背景" aria-pressed="false">背景纹理</button>
+        <button class="tag-btn" type="button" data-tag="城市" aria-pressed="false">城市建筑</button>
+        <button class="tag-btn" type="button" data-tag="生活" aria-pressed="false">生活方式</button>
+        <button class="tag-btn" type="button" data-tag="科技" aria-pressed="false">科技创意</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="card" data-tags="自然 背景">
+          <div class="card-media">
+            <span class="badge free">免费商用</span>
+            <img src="https://picsum.photos/seed/tuku-nature-01/720/540" alt="清晨薄雾笼罩的山谷草甸自然风光图库大全素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>晨雾山谷草甸实拍</h3>
+            <p>低饱和的晨光与雾气层次分明，适合用于品牌故事首图、旅行专题页头图，以及环保主题的图库大全专题配图。</p>
+            <div class="card-meta"><span>自然 · 5472×3648</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>128</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="商务 生活">
+          <div class="card-media">
+            <span class="badge">正版授权</span>
+            <img src="https://picsum.photos/seed/tuku-biz-02/720/540" alt="商务团队在明亮会议室讨论方案的图库大全办公素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>会议室协作讨论场景</h3>
+            <p>真实办公环境抓拍，人物表情自然，可直接用于企业官网团队介绍、招商演示文稿与企业新闻稿配图。</p>
+            <div class="card-meta"><span>商务 · 6000×4000</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>96</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="背景 科技">
+          <div class="card-media">
+            <span class="badge free">免费商用</span>
+            <img src="https://picsum.photos/seed/tuku-bg-03/720/540" alt="蓝紫色渐变几何网格抽象科技背景纹理图库大全素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>渐变几何网格背景</h3>
+            <p>分辨率友好、压缩体积小的抽象背景，适合科技产品发布会KV、数据类长图底纹与移动端启动页使用。</p>
+            <div class="card-meta"><span>背景 · 矢量+JPG</span><span>插画</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>214</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市">
+          <div class="card-media">
+            <span class="badge">正版授权</span>
+            <img src="https://picsum.photos/seed/tuku-city-04/720/540" alt="黄昏时分的城市天际线与玻璃幕墙建筑群城市风光图库大全图片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>黄昏城市天际线</h3>
+            <p>暖色天空与冷色楼宇形成对比，画面留白充足，便于叠加标题文字，适合文旅宣传与房地产项目展示。</p>
+            <div class="card-meta"><span>城市 · 5000×3333</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>173</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活">
+          <div class="card-media">
+            <span class="badge free">免费商用</span>
+            <img src="https://picsum.photos/seed/tuku-life-05/720/540" alt="手冲咖啡注水瞬间的慢生活静物图库大全高清图片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>手冲咖啡慢生活静物</h3>
+            <p>近景浅景深，质感细腻，适用于生活方式专栏封面、咖啡馆菜单背景以及电商详情页的氛围模块。</p>
+            <div class="card-meta"><span>生活 · 4800×3200</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>88</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科技 背景">
+          <div class="card-media">
+            <span class="badge">正版授权</span>
+            <img src="https://picsum.photos/seed/tuku-tech-06/720/540" alt="深色数据光效与芯片电路风格的科技创意图库大全素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>深色数据光效概念图</h3>
+            <p>冷调光线与颗粒粒面构成的技术感画面，适合人工智能、云计算、数字经济等行业的图库大全专题配图。</p>
+            <div class="card-meta"><span>科技 · 6000×4000</span><span>合成</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>205</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然">
+          <div class="card-media">
+            <span class="badge free">免费商用</span>
+            <img src="https://picsum.photos/seed/tuku-nature-07/720/540" alt="海岸礁石与浪花冲击的自然风景图库大全摄影作品" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>礁石海岸浪花长曝</h3>
+            <p>慢门拍摄带来丝滑水面质感，画面张力强，适合户外品牌、露营装备以及沿海城市形象宣传使用。</p>
+            <div class="card-meta"><span>自然 · 5400×3600</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>142</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="商务 背景">
+          <div class="card-media">
+            <span class="badge">正版授权</span>
+            <img src="https://picsum.photos/seed/tuku-biz-08/720/540" alt="浅色木质办公桌与文具俯拍商务背景图库大全素材" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>办公桌面俯拍背景</h3>
+            <p>构图规整、中央留空，方便放置产品截图与文字说明，是制作图库大全方位介绍长页的常用底图。</p>
+            <div class="card-meta"><span>商务 · 4500×3000</span><span>实拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="0" aria-pressed="false">♡ <span>117</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WHY US</span>
+        <h2>为什么把素材需求交给图库大全</h2>
+        <p>选择图库大全，本质上是选择一套更省心的图片素材工作流：检索更快、授权更清晰、交付规格更完整，让设计、运营与市场团队少走弯路。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>分类清晰，检索直接</h3>
+          <p>图库大全按场景、色调、构图与用途建立多维标签，输入一个关键词即可同时命中标题、分类与标签，避免在大量无关图片中翻找。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>授权说明透明</h3>
+          <p>每张图片素材都标注免费商用或正版授权范围，并给出常见使用场景提示，帮助你判断是否符合当前项目的图片使用要求。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>多规格同步下载</h3>
+          <p>同一张素材提供网页压缩版、社交媒体版与高分辨率原图，图库大全的规格建议可减少二次裁切造成的画面损失。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>持续更新与专题策划</h3>
+          <p>围绕季节、节日和行业热点，图库大全定期整理专题合集，让高清图片素材的选图灵感更容易被捕捉到。</p>
+        </div>
+        <div class="feature">
+          <div class="num">05</div>
+          <h3>适合团队协作</h3>
+          <p>收藏状态、点赞计数与链接复制功能帮助团队快速传递候选素材，在评审沟通中减少重复截图与描述成本。</p>
+        </div>
+        <div class="feature">
+          <div class="num">06</div>
+          <h3>兼顾加载性能</h3>
+          <p>页面大量使用懒加载与自适应图片尺寸，在移动网络下也能流畅浏览图库大全的素材列表，保持良好的阅读体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">ABOUT</span>
+        <h2>图库大全是什么：一个专注高清图片素材的内容平台</h2>
+        <p>图库大全面向内容创作者、设计师、市场人员与中小企业，提供覆盖自然风光、商务办公、背景纹理、城市建筑、生活方式与科技创意的图片素材集合。平台不追求数量堆砌，而是强调可用性：画面干净、主体明确、留白合理，拿来就能进稿。</p>
+        <ul>
+          <li>实拍与插画并重，兼顾真实感与设计自由度；</li>
+          <li>免费商用与正版授权双通道，满足不同预算；</li>
+          <li>按用途给出裁切建议，减少反复调整的比例问题；</li>
+          <li>图片 alt 与描述同步维护，便于检索与无障碍阅读。</li>
+        </ul>
+        <a class="btn btn-solid" href="#gallery">进入素材图库</a>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/tuku-roadmap/900/680" alt="创意团队在桌面上整理图片素材与色彩稿的工作场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2>图库资讯与选图点评</h2>
+        <p>围绕高清图片素材的使用场景，图库大全整理了一些实用观察：哪些画面更容易支撑长文案，哪些题材更适合节庆节点投放，以及在真实项目中如何平衡版权与预算。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>年终复盘季：商务类图片素材的三种稳妥用法</h3>
+          <p>年终节点，企业内容普遍进入复盘与展望。选用中性色调、包含真实协作动作的商务图片素材，往往比摆拍握手画面更耐看，也更容易与数据图表自然衔接。图库大全建议为同类稿件预留竖版与横版两种构图备用。</p>
+          <a class="read-more" href="#gallery">查看商务素材 →</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>背景纹理怎么挑：让文字始终清晰可读</h3>
+          <p>背景类图片素材的核心任务是辅助阅读而非抢戏。选择低对比度、方向统一的纹理，并在标题下方维持安静区域，可以显著提升信息传达效率。图库大全的渐变网格背景系列正是基于这一判断整理而成。</p>
+          <a class="read-more" href="#gallery">查看背景素材 →</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>城市场景素材：文旅与地方传播的视觉起点</h3>
+          <p>城市题材的图片素材既要具备识别度，又要避免过度依赖单一地标。黄昏天际线、街区生活局部与建筑细节组合使用，往往能构成更有层次的叙事。图库大全提示，注意选取留白朝向与排版文字方向一致。</p>
+          <a class="read-more" href="#gallery">查看城市素材 →</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>免费不等于随意：商用图片素材的核对清单</h3>
+          <p>使用免费商用的图片素材时，仍建议确认人物肖像、商标露出与场地授权等细节。图库大全为每份素材提供简要适用范围说明，帮助你在上线前完成一次快速自检，降低后续沟通成本。</p>
+          <a class="read-more" href="#guide">查看使用指南 →</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>移动端首图：比例与主体大小的取舍</h3>
+          <p>同一张高清图片素材在手机与桌面端的呈现差异明显。图库大全建议优先挑选主体居中或位于安全区域内的画面，并在确认下载前预览竖版裁切效果，避免关键信息被裁掉。</p>
+          <a class="read-more" href="#gallery">查看适配素材 →</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>自然类图片素材的配色逻辑</h3>
+          <p>山林、海岸与草甸天然带有稳定的色彩关系，适合作为品牌主色的采集来源。从图库大全的自然图集中提取两到三种主色，再与中性灰蓝搭配，能让整体视觉保持统一而不过分甜腻。</p>
+          <a class="read-more" href="#gallery">查看自然素材 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>使用指南：从检索到下载的四步流程</h2>
+        <p>下面这套流程适用于绝大多数日常需求，从图库大全找到合适的高清图片素材，到最终落地使用，通常只需十来分钟。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="num">一</div>
+          <h3>明确场景与比例</h3>
+          <p>先确定图片要放在横幅、卡片还是长图模块，明确比例与安全区域，再去检索，可大幅降低返工率。</p>
+        </div>
+        <div class="feature">
+          <div class="num">二</div>
+          <h3>用关键词与标签双筛</h3>
+          <p>在图库大全搜索框输入主题词，再结合分类标签缩小范围，例如“商务 + 背景”常能得到更适合排版的安静画面。</p>
+        </div>
+        <div class="feature">
+          <div class="num">三</div>
+          <h3>核对授权与用途</h3>
+          <p>确认素材标注为免费商用还是正版授权，并留意人物、品牌标识等细节是否符合当前项目的合规要求。</p>
+        </div>
+        <div class="feature">
+          <div class="num">四</div>
+          <h3>收藏并统一交付</h3>
+          <p>用收藏功能标记候选素材，复制链接发给协作者评审，确认后按目标尺寸导出，完成素材归档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>图库大全常见问题</h2>
+        <p>关于图片素材的授权、规格与检索，这里汇总了读者最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>图库大全里的图片素材都可以商用吗？</summary>
+          <p>素材卡片会明确标注“免费商用”或“正版授权”。免费商用素材可直接用于多数商业场景；正版授权素材需按对应授权范围使用。建议在下载前核对卡片说明，涉及人物肖像或品牌标识的画面请额外确认。</p>
+        </details>
+        <details>
+          <summary>如何在大量图片素材中快速找到合适的图？</summary>
+          <p>可使用页面顶部的搜索框输入主题词，配合分类标签进行双重筛选。搜索会同时匹配素材标题、分类与标签，输入“背景”“城市夜景”等词即可实时过滤结果。</p>
+        </details>
+        <details>
+          <summary>下载的图片素材分辨率够不够印刷使用？</summary>
+          <p>页面标注的最高分辨率多为 4500 像素以上，满足常规画册、展板与海报输出需求。若用于大幅面喷绘，建议选择实拍原图并提前确认印刷尺寸与出血要求。</p>
+        </details>
+        <details>
+          <summary>移动端浏览图库大全会有明显卡顿吗？</summary>
+          <p>素材列表采用懒加载与自适应尺寸，图片进入视口后才开始请求，并配合响应式网格自动调整列数，因此在移动网络下也能保持较顺畅的浏览节奏。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的素材会被记录吗？</summary>
+          <p>收藏与点赞属于当前页面的交互状态，点击后按钮会即时反馈并更新计数，便于在评审过程中标记候选素材。刷新页面后状态会重置。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅图库大全每周精选</h2>
+          <p>每周一封邮件，推送当周更新的高清图片素材专题与选图建议，覆盖商务、自然、城市与科技等常见场景。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="cta-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>图库大全</h3>
+        <p>图库大全是一个专注高清图片素材与正版图库浏览的内容平台，致力于让图片素材的检索、授权与交付变得更简单。</p>
+        <p>页面内容以素材分类、使用指南与选图点评为主，持续更新专题合集。</p>
+      </div>
+      <div>
+        <h3>素材分类</h3>
+        <ul>
+          <li><a href="#gallery">自然风光图片</a></li>
+          <li><a href="#gallery">商务办公图片</a></li>
+          <li><a href="#gallery">背景纹理图片</a></li>
+          <li><a href="#gallery">城市建筑图片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台栏目</h3>
+        <ul>
+          <li><a href="#value">平台优势</a></li>
+          <li><a href="#topics">图库资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：service@tukudq.example</li>
+          <li>合作：partner@tukudq.example</li>
+          <li>更新时间：2026年12月3日</li>
+          <li>素材说明与授权规则以卡片标注为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 图库大全 · 高清图片素材与正版图库浏览平台</span>
+      <span>关键词：图库大全、高清图片素材、正版图库大全</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('galleryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var kwInput = document.getElementById('kw');
+  var hint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagRow = document.getElementById('tagRow');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (kwInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var desc = (card.querySelector('p') ? card.querySelector('p').textContent : '').toLowerCase();
+      var alt = (card.querySelector('img') ? card.querySelector('img').alt : '').toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchKw = !kw || title.indexOf(kw) > -1 || desc.indexOf(kw) > -1 ||
+                    alt.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = '没有找到匹配的图库大全素材，请尝试“商务”“背景”“自然”等关键词，或切换标签查看全部。';
+      hint.classList.add('is-empty');
+    }else if(kw){
+      hint.textContent = '已为你筛选出 ' + shown + ' 组与“' + kwInput.value.trim() + '”相关的图库大全素材。';
+      hint.classList.remove('is-empty');
+    }else{
+      hint.textContent = '输入关键词即可实时过滤下方图库大全素材卡片，支持标题、分类与标签匹配。';
+      hint.classList.remove('is-empty');
+    }
+  }
+
+  var kwTimer;
+  kwInput.addEventListener('input', function(){
+    clearTimeout(kwTimer);
+    kwTimer = setTimeout(applyFilter, 180);
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); kwInput.focus(); });
+
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    activeTag = btn.dataset.tag || 'all';
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.icon-btn.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var count = parseInt(likeBtn.dataset.like || '0', 10);
+      var base = parseInt(span.textContent, 10) - count;
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.dataset.like = 0;
+        span.textContent = base;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.dataset.like = 1;
+        span.textContent = base + 1;
+      }
+      likeBtn.firstChild.nodeValue = pressed ? '♡ ' : '♥ ';
+      return;
+    }
+    var saveBtn = e.target.closest('.icon-btn.save');
+    if(saveBtn){
+      var on = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      saveBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏该图片素材' : '已收藏该图片素材');
+      return;
+    }
+    var copyBtn = e.target.closest('.icon-btn.copy');
+    if(copyBtn){
+      var card = copyBtn.closest('.card');
+      var title = card && card.querySelector('h3') ? card.querySelector('h3').textContent : '图库大全素材';
+      var link = location.href.split('#')[0] + '#gallery';
+      var done = function(){ showToast('已复制“' + title + '”的链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制链接：' + link); });
+      }else{
+        showToast('复制链接：' + link);
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址后再提交。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，图库大全每周精选将发送至 ' + v + '。';
+    emailInput.value = '';
+    showToast('订阅成功，谢谢关注图库大全');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
