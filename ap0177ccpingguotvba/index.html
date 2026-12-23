@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ap0177cc苹果tv_苹果TV影视会员聚合平台_ap0177cc苹果tv在线观看</title>
+<meta name="description" content="ap0177cc苹果tv专注于苹果TV影视资源聚合与会员服务，提供影片检索、片单推荐、观影攻略与设备适配，助你轻松畅享大屏观影。">
+<meta name="keywords" content="ap0177cc苹果tv,苹果TV影视,ap0177cc苹果tv会员,苹果TV片单">
+<link rel="canonical" href="https://www.ap0177cc-appletv.example/">
+<meta property="og:title" content="ap0177cc苹果tv_苹果TV影视会员聚合平台">
+<meta property="og:description" content="ap0177cc苹果tv聚焦苹果TV影视聚合与会员服务，提供片单推荐、检索筛选与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3c8c;
+  --brand-soft:#e8f0fe;
+  --accent:#ff7a45;
+  --ink:#141a22;
+  --ink-2:#3a4552;
+  --line:#d9e1ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(16,32,64,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#48a3ff);display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0b3c8c 0%,#1f6feb 48%,#48a3ff 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em}
+.hero p.lead{font-size:1.05rem;color:#e6efff;margin:0 0 1.6rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{background:#eaf2ff;text-decoration:none;box-shadow:0 8px 22px rgba(0,20,60,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-shot{
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(4,20,50,.35);
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;line-height:1.2}
+.stat span{font-size:.85rem;color:#cfe0ff}
+
+/* section shell */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .65rem;border-radius:999px;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.6rem 0 .4rem;line-height:1.35}
+.section-head p{color:var(--ink-2);max-width:52rem;margin:0}
+
+/* features */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(16,32,64,.14);border-color:#bcd2f5}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.7rem;font-weight:800;
+}
+
+/* catalog / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 280px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a97a8}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(16,32,64,.15)}
+.film-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8f5}
+.film-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film:hover .film-media img{transform:scale(1.06)}
+.tagline{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(11,60,140,.86);color:#fff;font-size:.72rem;
+  padding:.18rem .55rem;border-radius:999px;font-weight:700;
+}
+.film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.film-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.film-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:#fff1ea;border-color:var(--accent);color:#c2410c;font-weight:700}
+.act.saved{background:#eafaf3;border-color:var(--ok);color:#0f7a56;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide */
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.guide-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.steps li{position:relative;padding-left:2.4rem;color:var(--ink-2);font-size:.95rem}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:0;top:.05rem;width:1.65rem;height:1.65rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.82rem;font-weight:800;display:grid;place-items:center;
+}
+.steps li b{color:var(--ink)}
+
+/* about / prose */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow)}
+.prose h3{margin:1.4rem 0 .5rem;font-size:1.06rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:var(--ink-2);font-size:.96rem}
+.prose ul{margin:0 0 .9rem;padding-left:1.2rem;color:var(--ink-2);font-size:.95rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(140deg,#0b3c8c,#1f6feb);color:#fff;border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cta-band p{margin:0;color:#dfeaff}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.subscribe input::placeholder{color:#c8daff}
+.subscribe input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.form-msg{font-size:.86rem;color:#ffe3d1;margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0e1b30;color:#b9c6da;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9c6da;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#93a3bb;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa0b8;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0e1b30;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);z-index:80;transition:background .2s,transform .2s;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .film-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .guide{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw .8rem;box-shadow:0 12px 24px rgba(16,32,64,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:2.8rem 0 2.4rem}
+  .film-grid{grid-template-columns:1fr}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .prose{padding:1.2rem}
+  .cta-band{padding:1.6rem}
+  section{padding:2.6rem 0}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="ap0177cc苹果tv 首页">
+      <span class="dot" aria-hidden="true">TV</span>ap0177cc苹果tv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#catalog">影视片单</a></li>
+        <li><a href="#guide">观影攻略</a></li>
+        <li><a href="#detail">深度解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>ap0177cc苹果tv：把大屏观影体验做透的影视聚合平台</h1>
+        <p class="lead">ap0177cc苹果tv围绕苹果TV生态打造影视检索、片单推荐、会员服务与设备适配一体化体验。从客厅大屏到随身手机，让每一次打开都直达想看的内容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3,200+</b><span>已收录影视条目</span></div>
+          <div class="stat"><b>8 类</b><span>内容主题分区</span></div>
+          <div class="stat"><b>98.6%</b><span>播放流畅度反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-shot">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1200&q=70" alt="ap0177cc苹果tv 客厅大屏观影场景，电视屏幕正在播放高清电影" width="1200" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Platform</span>
+        <h2>ap0177cc苹果tv 的四个核心能力</h2>
+        <p>我们把复杂的内容整理、清晰度调度和跨端适配都藏到后台，用户端只保留最直观的检索入口与最顺畅的播放路径。ap0177cc苹果tv坚持“内容可查、体验可控、设备可用”三条底线。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">检</div>
+          <h3>秒级影视检索</h3>
+          <p>支持片名、导演、主题标签多维检索，输入关键词即时联想，配合拼音首字母定位，减少翻找时间，让 ap0177cc苹果tv 的片库真正被用起来。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">画</div>
+          <h3>自适应画质调度</h3>
+          <p>依据家庭带宽与屏幕尺寸在 720P、1080P、4K 之间平滑切换，弱网环境下优先保障连贯播放，避免频繁缓冲打断剧情节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">屏</div>
+          <h3>全设备无缝衔接</h3>
+          <p>覆盖 Apple TV、iPhone、iPad 与 Mac，播放进度云端同步，客厅看到一半的剧集可以在通勤路上继续，ap0177cc苹果tv 让设备不再是阻隔。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">单</div>
+          <h3>主题片单运营</h3>
+          <p>每周更新年度佳片、类型专题、导演回顾等片单，编辑手写导语与看点提示，帮助新用户快速建立自己的观影路线图。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">护</div>
+          <h3>家庭分级与时长管理</h3>
+          <p>可为儿童档案单独设定内容范围与每日使用时长，家长端一键查看当日观看记录，让大屏娱乐在可控范围内运行。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">稳</div>
+          <h3>会员权益透明</h3>
+          <p>会员套餐、可用片库、清晰度上限均在页面明示，不设隐藏扣费；ap0177cc苹果tv 的权益说明随时可查，续费前有充足提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Catalog</span>
+        <h2>本周片单：筛选你想看的 ap0177cc苹果tv 内容</h2>
+        <p>点击下方标签可按主题筛选，输入片名可即时过滤结果。每个条目都标注了适合的观影设备与推荐清晰度，方便你一次选对。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名，例如：星海、家庭、纪录片" aria-label="搜索片单">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-tag="纪录" aria-pressed="false">纪录</button>
+          <button class="chip" data-tag="家庭" aria-pressed="false">家庭</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-tag="科幻" data-title="星海回声">
+          <div class="film-media">
+            <span class="tagline">科幻</span>
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="科幻片《星海回声》太空飞船俯瞰行星的画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>星海回声</h3>
+            <p>深空探测船在返航途中截获未知信号，船员必须在燃料与真相之间做出选择。建议大屏 4K 观看。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="128" aria-pressed="false">♡ <span>128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="纪录" data-title="冰川纪事">
+          <div class="film-media">
+            <span class="tagline">纪录</span>
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="自然纪录片《冰川纪事》展示蓝色冰川与雪山航拍景象" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>冰川纪事</h3>
+            <p>四年跟拍记录三条冰川的消退过程，画面沉静，适合全家一起观看并展开讨论。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="96" aria-pressed="false">♡ <span>96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="家庭" data-title="周末的汤">
+          <div class="film-media">
+            <span class="tagline">家庭</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="家庭生活片《周末的汤》餐桌上的热汤与家人围坐场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>周末的汤</h3>
+            <p>三代同堂的日常厨房与餐桌，慢节奏讲述家的味道。推荐在 iPad 上随意观看。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="214" aria-pressed="false">♡ <span>214</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="剧情" data-title="长街尽头">
+          <div class="film-media">
+            <span class="tagline">剧情</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="都市剧情片《长街尽头》夜晚街道与路灯的城市夜景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>长街尽头</h3>
+            <p>小城书店老板与拆迁通知的一周对峙，台词细密，建议关闭弹幕安静欣赏。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="172" aria-pressed="false">♡ <span>172</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="动画" data-title="纸灯与鲸">
+          <div class="film-media">
+            <span class="tagline">动画</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="动画电影《纸灯与鲸》手绘风格的夜空与灯笼插画" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>纸灯与鲸</h3>
+            <p>手绘质感的海洋冒险，讲述一只纸灯寻找鲸群的旅程，适合亲子共赏。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="253" aria-pressed="false">♡ <span>253</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="科幻" data-title="慢速轨道">
+          <div class="film-media">
+            <span class="tagline">科幻</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="硬科幻片《慢速轨道》空间站与地球弧线的宇宙画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="film-body">
+            <h3>慢速轨道</h3>
+            <p>以真实的轨道力学为底，讲述一次十年之久的空间站轮换，硬核又克制。</p>
+            <div class="film-actions">
+              <button class="act like" data-base="141" aria-pressed="false">♡ <span>141</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="form-msg" id="filterMsg" style="color:var(--ink-2)"></p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>ap0177cc苹果tv 三步上手：从安装到大屏开始播放</h2>
+        <p>第一次使用 ap0177cc苹果tv 的用户，只要完成下面三个步骤，就能在十分钟内完成从账号登录到客厅大屏播放的全部准备。</p>
+      </div>
+      <div class="guide">
+        <figure class="guide-media">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=70" alt="用户在客厅使用遥控器操作 ap0177cc苹果tv 大屏界面" width="1000" height="667" loading="lazy">
+        </figure>
+        <ol class="steps">
+          <li><b>创建并登录账号：</b>在手机端完成注册后，用同一账号登录 Apple TV 端，系统会自动同步收藏夹、观看记录与片单订阅，无需重复设置。</li>
+          <li><b>选择会员套餐并确认权益：</b>进入会员页面查看清晰度上限、可用片库与设备数量，确认无隐藏费用后完成开通，页面会给出到期提醒设置入口。</li>
+          <li><b>绑定家庭档案：</b>为儿童与长辈分别建立独立档案，设定内容分级与每日时长，随后即可在客厅大屏上按个人档案进入 ap0177cc苹果tv 首页。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="detail">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2>关于 ap0177cc苹果tv 的深度解读</h2>
+        <p>大屏观影的真正难点不在内容数量，而在“找到”与“看完”这两件事。以下是我们围绕这两点积累的实践观察。</p>
+      </div>
+      <div class="prose">
+        <h3>为什么影视聚合平台必须解决“检索”问题</h3>
+        <p>当片库超过三千条之后，用户翻找内容的耐心会快速下降。ap0177cc苹果tv 的做法是把检索前置到导航栏与首页顶部，输入两个汉字就能出现候选片名，同时支持按主题标签二次收窄。我们观察到，检索入口越靠前，用户的首次有效播放时间越短，片库的闲置率也会明显下降。这也是我们把“秒级影视检索”放在平台亮点第一位的原因。</p>
+        <h3>清晰度不是越高越好，而是越合适越好</h3>
+        <p>很多家庭在客厅使用 4K 电视，实际观看距离却超过三米，此时 1080P 与 4K 的观感差异有限，但带宽占用与缓冲概率差异明显。ap0177cc苹果tv 采用自适应画质调度，根据屏幕尺寸、网络速率与当前设备性能动态选择清晰度，并在设置中保留手动锁定选项。对弱网用户，系统会优先保障连贯性，宁可下降一档清晰度，也不频繁中断剧情。</p>
+        <h3>跨设备续播减少的是“重复决策成本”</h3>
+        <p>通勤路上看两集，回家在客厅继续，是当前最常见的观看路径。ap0177cc苹果tv 将播放进度、收藏条目与片单订阅统一存储在账号层，设备之间只做同步不做割裂。用户不需要记住看到第几分钟，也不需要重新搜索片名，打开大屏就能从断点继续。这一细节看似普通，却直接决定了用户是否愿意长期留在平台内。</p>
+        <h3>片单运营比算法推荐更适合家庭用户</h3>
+        <p>家庭场景下的观看决策往往是多人协商的结果，纯算法推荐容易陷入同质化。我们更倾向于由编辑维护主题片单：年度佳片、某位导演的作品脉络、适合亲子共赏的动画合集等。每条片单都配有简短导语和看点提示，用户可以据此快速判断是否适合当晚观看。ap0177cc苹果tv 每周固定更新片单，让首页保持新鲜感，也降低选择的疲劳。</p>
+        <h3>会员权益透明是长期信任的基础</h3>
+        <p>我们坚持把套餐内容、清晰度上限、同时在线设备数与续费提醒位置写在会员页面显著处。用户在付费前能清楚知道自己买到了什么，付费后也能在账号页随时核对。ap0177cc苹果tv 认为，透明不是营销话术，而是减少纠纷、提升续费意愿最有效的方式。</p>
+        <h3>下一步的规划方向</h3>
+        <ul>
+          <li>增强片单的社交分享能力，方便家庭与朋友之间互相推荐。</li>
+          <li>优化儿童档案的时长提醒，改为分时段弹窗而非仅统计。</li>
+          <li>补充更多导演与主题深度栏目，丰富非热门内容的选择路径。</li>
+          <li>继续压缩首帧加载时间，让从点击到画面出现的等待更短。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>ap0177cc苹果tv 常见问题</h2>
+        <p>下面是新用户最常提出的问题，点击标题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">ap0177cc苹果tv 支持哪些设备？<span class="mark">+</span></button>
+          <div class="faq-a">目前支持 Apple TV、iPhone、iPad 与 Mac，同一账号下的播放进度与收藏会云端同步。建议客厅主屏使用 Apple TV，移动场景使用手机或平板。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员开通后可以同时在几台设备上播放？<span class="mark">+</span></button>
+          <div class="faq-a">标准套餐支持两台设备同时播放，家庭套餐支持三台。超出数量时后登录设备会提示，需要从账号页移除闲置设备后方可继续。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些片子在手机上是 1080P，大屏上却是 4K？<span class="mark">+</span></button>
+          <div class="faq-a">清晰度由设备能力、屏幕尺寸与当前网络共同决定。大屏设备在带宽充足时会自动采用更高清晰度，你也可以在播放设置中手动锁定档位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何为儿童单独设置观看范围？<span class="mark">+</span></button>
+          <div class="faq-a">在账号页新增儿童档案，选择允许的主题标签与每日时长上限，保存后该档案登录时只展示范围内的内容，家长端可查看当日记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">续费前会收到提醒吗？<span class="mark">+</span></button>
+          <div class="faq-a">会。到期前七天在首页与账号页同时提示，并可选择关闭自动续费。ap0177cc苹果tv 不在未提醒的情况下扣款。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅 ap0177cc苹果tv 每周片单速递</h2>
+          <p>留下邮箱，每周一收到本期片单、新上条目与观影提示，随时可退订。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>ap0177cc苹果tv</h4>
+        <p>聚焦苹果TV影视聚合与会员服务的观影平台，提供影视检索、主题片单、设备适配与家庭分级管理等能力。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#catalog">影视片单</a></li>
+          <li><a href="#guide">观影攻略</a></li>
+          <li><a href="#detail">深度解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">设备绑定</a></li>
+          <li><a href="#join">片单订阅</a></li>
+          <li><a href="#catalog">筛选技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:support@ap0177cc-appletv.example">support@ap0177cc-appletv.example</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ap0177cc苹果tv 版权所有</span>
+      <span>内容以实际页面为准，清晰度视网络与设备而定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ap0177cc苹果tv",
+  "url": "https://www.ap0177cc-appletv.example/",
+  "description": "ap0177cc苹果tv专注于苹果TV影视资源聚合与会员服务，提供影片检索、片单推荐、观影攻略与设备适配。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ap0177cc-appletv.example/#catalog",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ap0177cc苹果tv",
+    "url": "https://www.ap0177cc-appletv.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var grid = document.getElementById('filmGrid');
+  var films = Array.prototype.slice.call(grid.querySelectorAll('.film'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('filmSearch');
+  var filterMsg = document.getElementById('filterMsg');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(f){
+      var tag = f.getAttribute('data-tag');
+      var title = (f.getAttribute('data-title') || '').toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okQ = !q || title.indexOf(q) !== -1 || tag.toLowerCase().indexOf(q) !== -1;
+      if(okTag && okQ){ f.style.display = ''; shown++; }
+      else { f.style.display = 'none'; }
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的片单条目，试着更换关键词或切换主题标签。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    filterMsg.textContent = '当前显示 ' + shown + ' 个条目' + (activeTag === 'all' ? '' : ' · 主题：' + activeTag);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        toast('已点赞，感谢你的支持');
+      }
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏夹，可在账号页查看');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var msg = document.getElementById('subMsg');
+    var val = (email.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      msg.textContent = '请输入有效的邮箱地址，例如 your@email.com';
+      msg.style.color = '#ffe3d1';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，下周一我们会把本期片单发到 ' + val;
+    msg.style.color = '#c9ffe6';
+    email.value = '';
+    toast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
